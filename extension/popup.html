@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Password Manager</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="header">
+    <img src="icons/icon48.png" class="logo" alt="">
+    <h1>Password Manager</h1>
+  </div>
+
+  <div class="status-row">
+    <span class="dot" id="dot"></span>
+    <span id="status-text">Checking…</span>
+  </div>
+
+  <div id="last-capture" class="last-capture hidden">
+    <strong>Last saved:</strong> <span id="last-url"></span>
+  </div>
+
+  <div class="manual-save">
+    <button id="btn-save">Save Current Page Login</button>
+    <div id="save-result" class="save-result hidden"></div>
+  </div>
+
+  <div class="footer">
+    Logins are captured automatically when you sign in to sites.<br>
+    Use the button above if automatic capture missed a login.
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

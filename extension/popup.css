@@ -1,0 +1,79 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  width: 290px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, sans-serif;
+  font-size: 13px;
+  color: #2c3e50;
+  background: #fff;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 16px 12px;
+  background: #2c3e50;
+  color: #fff;
+}
+.logo { width: 22px; height: 22px; }
+h1 { font-size: 14px; font-weight: 600; color: #fff; }
+
+.status-row {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 13px 16px;
+  border-bottom: 1px solid #f0f0f0;
+}
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #bdc3c7;
+  flex-shrink: 0;
+}
+.dot.connected    { background: #27ae60; }
+.dot.disconnected { background: #e74c3c; }
+
+.last-capture {
+  padding: 9px 16px;
+  font-size: 12px;
+  color: #555;
+  border-bottom: 1px solid #f0f0f0;
+  word-break: break-all;
+}
+
+.manual-save {
+  padding: 12px 16px;
+  border-bottom: 1px solid #f0f0f0;
+}
+.manual-save button {
+  width: 100%;
+  padding: 8px 0;
+  background: #2980b9;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-size: 13px;
+  cursor: pointer;
+}
+.manual-save button:hover { background: #3498db; }
+.manual-save button:disabled { background: #95a5a6; cursor: default; }
+
+.save-result {
+  margin-top: 7px;
+  font-size: 12px;
+  text-align: center;
+}
+.save-result.ok  { color: #27ae60; }
+.save-result.err { color: #e74c3c; }
+
+.hidden { display: none; }
+
+.footer {
+  padding: 11px 16px 14px;
+  font-size: 11px;
+  color: #888;
+  line-height: 1.5;
+}
