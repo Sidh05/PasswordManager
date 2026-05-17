@@ -1,0 +1,4 @@
+cryptography
+bcrypt
+pyotp
+qrcode
